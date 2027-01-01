@@ -1,6 +1,8 @@
 # Muhammad Zubair Raihan
 
-[Portfolio](https://reinch.github.io/) · [Selected work](https://reinch.github.io/#projects)
+[Portfolio](https://reinch.github.io/) · [Projects](https://reinch.github.io/#projects)
+
+[Download CV](./Muhammad-Zubair-Raihan-CV.pdf)
 
 ## Add or update a project
 
@@ -18,12 +20,13 @@ Example entry
   description: "A short description of what the project does.",
   url: "https://github.com/reinch/example",
   image: "assets/img/portfolio/example.webp",
+  tools: ["Python", "FastAPI"],
   art: "code"
 },
 ```
 
-The optional art field selects a cover illustration. Choices include `code`, `house`, `road`, `planet`, `search`, `test`, `phone` and `weave`. The default is `code`. The image field adds a separate Preview button. Projects appear in array order.
+The optional art field selects a cover illustration. The optional `tools` list goes under the description. Cover choices include `document`, `code`, `house`, `road`, `planet`, `search`, `test`, `phone` and `weave`. The default is `code`. The image field adds a separate Preview button. Projects appear in array order.
 
 ## Local preview
 
-Open index.html in a browser. The site uses static HTML, CSS and JavaScript with no build step. Edit the page text in index.html, the visual styling in portfolio.css and the AI Lab explanations in portfolio.js.
+Open index.html in a browser. The site uses static HTML, CSS and JavaScript with no build step. Use the filename Muhammad-Zubair-Raihan-CV.pdf when updating the downloadable CV. Edit the page text in index.html, the visual styling in portfolio.css and the AI Lab explanations in portfolio.js.

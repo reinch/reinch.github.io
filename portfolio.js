@@ -87,17 +87,74 @@ all('.decor').forEach((svg,index) => {
     ? '<path d="M-10 '+(97+i*5)+' Q65 '+(100-i*6)+' 111 '+(112-i*3)+' T265 '+(48+i*5)+'" fill="none" stroke="currentColor" stroke-width=".85"/>'
     : '<rect x="60" y="16" width="114" height="114" rx="15" fill="none" stroke="currentColor" stroke-width=".75" transform="translate('+(i*1.6)+' '+(i*2.6)+') rotate('+(38+i*1.3)+' 117 73)"/>');
 });
-const illustrations = {
-  house: ['#68f8d8','#0d4847','<path d="m153 100 97-73 97 73M182 97v74h136V97M229 171v-54h42v54"/><path d="M167 90V56h24v16M302 82h48l24-24M182 125h-39l-25 25" opacity=".5"/><circle cx="376" cy="56" r="5"/><circle cx="115" cy="153" r="5"/>'],
-  test: ['#c2b7ff','#383061','<rect x="141" y="30" width="218" height="139" rx="13"/><path d="M141 58h218M158 44h3m9 0h3m9 0h3M224 115l19 19 35-41"/><path d="M189 100h-72m72 24H96m211-24h76m-76 24h94" opacity=".4"/>'],
-  planet: ['#8ac8ff','#153c6b','<circle cx="250" cy="100" r="68"/><g transform="rotate(-22 250 100)"><ellipse cx="250" cy="100" rx="146" ry="24"/><ellipse cx="250" cy="100" rx="162" ry="31" opacity=".45"/><circle cx="382" cy="90" r="6" fill="currentColor"/></g>'],
-  search: ['#ffb3c5','#4e253f','<circle cx="236" cy="86" r="57"/><path d="M278 128l48 48M211 86h50M236 61v50"/><path d="M151 34h-26v26m0 80v26h26M349 34h26v26m0 80v26h-26" opacity=".55"/>'],
-  road: ['#73d2ff','#153658','<path d="m176 170 40-132m108 132L284 38M250 40v20m0 26v22m0 31v30"/><path opacity=".4" d="M107 124h50l12-33 15 13m132 0 15-13 12 33h50"/>'],
-  phone: ['#ffd592','#543921','<rect x="209" y="22" width="82" height="156" rx="14"/><path d="M239 35h22m-22 129h22M222 62h56m-56 14h41m-41 38h56m-56 14h41"/><path opacity=".5" d="M162 72h25m-13-13v26m149 33h24m-12-12v24"/>'],
-  weave: ['#ffa68c','#542c2e','<path d="m250 21 80 79-80 79-80-79Zm0 31 48 48-48 48-48-48Zm0 31 17 17-17 17-17-17Z"/><path opacity=".55" d="m196 43-57 57 57 57m108-114 57 57-57 57M110 100h60m160 0h60"/>'],
-  code: ['#66f1cc','#0d4847','<path d="m211 53-50 47 50 47m78-94 50 47-50 47m-21-112-36 130"/>']
+// Deterministic details keep the artwork stable across renders.
+function noise(n) {
+  const r = Math.sin(n * 14.273 + 29) * 46921;
+  return r - Math.floor(r);
+}
+const stars = (width,height,count) => repeat(count,i =>
+  '<circle cx="'+Math.round(noise(i+3)*width)+'" cy="'+Math.round(noise(i+4)*height)+
+  '" r="'+(.3+noise(i+10)*.9).toFixed(1)+'" opacity="'+(.15+noise(i)*.62).toFixed(2)+'"/>');
+$('.field').innerHTML = '<g fill="#9becff">'+stars(700,560,195)+'</g>'+
+  '<g stroke="#6ce5e0" stroke-width=".85" fill="none">'+
+  '<ellipse cx="351" cy="276" rx="325" ry="221" transform="rotate(-26 351 276)" opacity=".17"/>'+
+  '<ellipse cx="351" cy="276" rx="332" ry="224" transform="rotate(19 351 276)" opacity=".24" stroke-dasharray="1 6"/>'+
+  '<path d="M88 94h10m-5-5v10m490 366h10m-5-5v10M60 403h10m-5-5v10m550-293h10m-5-5v10" opacity=".7"/></g>';
+
+const papers = repeat(3,i => '<g transform="translate('+(195+i*46)+' '+(40-i*8)+') rotate('+(-15+i*10)+' 59 74)">'+
+  '<path d="M8 0h81l34 34v108q0 8-8 8H8q-8 0-8-8V8q0-8 8-8Z" fill="'+['#123940','#116460','#a5ffe7'][i]+'" stroke="#9dfbe6"/>'+
+  '<path d="M89 0v26q0 8 8 8h26" fill="#209785" stroke="#70e1cc"/>'+
+  '<g fill="none" stroke="'+(i===2?'#0b544b':'#49a498')+'" stroke-width="3" stroke-linecap="round">'+
+  '<path d="M19 60h78m-78 14h54m-54 14h68" opacity=".65"/><path d="M20 29h28M20 36h18"/>'+
+  '<path d="M32 106l-10 9 10 9m27-18 10 9-10 9m-10-21-8 24"/></g></g>');
+const blueprint = '<g stroke-linejoin="round" stroke="#a6d2ff" stroke-width="1.25">'+
+  '<path d="M300 14 425 92v72l-125 58-125-58V92Z" fill="#264e9e" fill-opacity=".18" stroke-dasharray="3 5"/>'+
+  '<path d="m194 104 113 48v55l-113-48Z" fill="#14366d"/>'+
+  '<path d="m307 152 48-69 48 24v52l-96 48Z" fill="#214f92"/>'+
+  '<path fill="#3675c5" d="m182 103 62-67 116 41-54 78Z"/>'+
+  '<path d="m306 155 54-78 54 33M283 196v-32l-27-12v32m74-10v-36l23-12v37ZM213 127l25 11v20l-25-11ZM370 119l15-8v25l-15 8Z" fill="none"/>'+
+  '<g stroke-opacity=".54">'+repeat(11,i=>'<path d="M'+(193+i*10)+' '+(108+i*4.13)+'l58-70"/>')+'</g></g>';
+const planet = '<defs><radialGradient id="night" cx=".32" cy=".15" r=".79"><stop stop-color="#9defff"/><stop offset=".21" stop-color="#597ed3"/><stop offset=".54" stop-color="#242368"/><stop offset="1" stop-color="#060a20"/></radialGradient></defs>'+
+  '<g fill="white">'+stars(600,240,265)+'</g><g transform="rotate(-18 300 119)">'+
+  '<ellipse cx="300" cy="119" rx="207" ry="32" fill="none" stroke="#aea3fb" opacity=".65"/>'+
+  '<circle cx="300" cy="119" r="94" fill="url(#night)" stroke="#a19ff2"/>'+
+  '<path d="M93 119a207 32 0 0 0 414 0M110 117a190 26 0 0 0 380 0" fill="none" stroke="#bbcbff" stroke-width="1.4"/>'+
+  '<circle cx="455" cy="140" r="5" fill="#e3efff"/></g>';
+const road = '<path d="m275 103-143 137m142-158 43-82m15 84 122 156m-126-129-71 129" stroke="#30657a" stroke-width="28"/>'+
+  '<g fill="none" stroke="#5facc8" opacity=".42" stroke-width="1.8" transform="rotate(-27 300 120)">'+
+  repeat(17,i=>'<path d="M-80 '+(i*26-98)+'h770M'+(i*44-31)+' -190v660"/>')+'</g>'+
+  '<path d="M50 178h153l70-61 74 1 84-81h145" stroke="#66f5ea" fill="none" stroke-width="4"/>'+
+  '<g transform="translate(300,95)"><circle cy="39" r="25" fill="#74ffe2" opacity=".2"/>'+
+  '<path d="M-41-12a41 41 0 0 1 82 0q0 25-41 64-41-39-41-64" fill="#a5fff1"/><circle cy="-12" r="16" fill="#175870"/></g>';
+const textile = '<g transform="translate(300 120) rotate(45)" fill="none" stroke-width="1.5">'+
+  repeat(13,i=>'<rect x="-'+(9+8*i)+'" y="-'+(9+8*i)+'" width="'+(18+i*16)+'" height="'+(18+i*16)+'" stroke="'+(i%3?'#fcc296':'#fa7756')+'" stroke-dasharray="'+(i%2?'6 3':'1 2')+'"/>')+'</g>';
+const covers = {
+  document:['#115957','#052226',papers], house:['#183e82','#091a36',blueprint],
+  planet:['#2b2260','#080d21',planet],road:['#0e4357','#092032',road],
+  phone:['#896323','#2b2118',''],test:['#584c88','#1b1732',''],search:['#325071','#122332',''],
+  weave:['#643834','#281618',textile+'<g opacity=".6" transform="translate(-197)">'+textile+'</g><g opacity=".6" transform="translate(197)">'+textile+'</g>'],
+  code:['#165655','#0b2229','<path stroke="#81efce" d="m254 76-53 44 53 44m92-88 53 44-53 44M318 55l-36 130" fill="none" stroke-width="4"/>']
 };
-const dots = repeat(77,i => '<circle cx="'+(34+(i%11)*43)+'" cy="'+(10+Math.floor(i/11)*30)+'" r="1.15"/>');
+function renderCover(element,project) {
+  const type = Object.hasOwn(covers,project.art) ? project.art : 'code';
+  const [glow,base,art] = covers[type];
+  element.style.setProperty('--glow',glow);
+  element.style.setProperty('--shade',base);
+  element.dataset.art = type;
+  element.setAttribute('aria-hidden','true');
+  if (!art && project.image) {
+    const image = document.createElement('img');
+    image.src=project.image;
+    image.alt='';
+    image.loading='lazy';
+    element.append(image);
+    return;
+  }
+  const dots = ['document','house','code'].includes(type)
+    ? '<g fill="white" opacity=".12">'+repeat(250,i=>'<circle cx="'+(12+24*(i%25))+'" cy="'+(12+24*Math.floor(i/25))+'" r="1"/>')+'</g>' : '';
+  element.innerHTML='<svg viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice">'+dots+(art || covers.code[2])+'</svg>';
+}
+
 // The list and all filters come from the same catalogue.
 const catalogue = window.portfolioProjects || [];
 const cards = $('#cards');
@@ -123,16 +180,15 @@ function externalLink(value) {
 function addProject(project) {
   const card = addElement(cards,'article','project');
   card.dataset.type = project.category;
-  const [tint, glow, paths] = Object.hasOwn(illustrations,project.art)
-    ? illustrations[project.art] : illustrations.code;
   const cover = addElement(card,'div','art');
-  cover.style.color = tint;
-  cover.style.setProperty('--glow',glow);
-  // Only the built-in SVG paths go into markup. Catalogue text stays plain text.
-  cover.innerHTML = '<svg viewBox="0 0 500 200" fill="none" aria-hidden="true"><g opacity=".23" fill="currentColor">'+dots+'</g><g stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">'+paths+'</g></svg>';
-  addElement(card,'div','kicker',project.category).style.color = tint;
+  renderCover(cover,project);
+  addElement(card,'div','kicker',project.category);
   addElement(card,'h3','',project.title);
   addElement(card,'p','',project.description);
+  if (project.tools?.length) {
+    const stack = addElement(card,'div','stack');
+    for (const tool of project.tools) addElement(stack,'span','',tool);
+  }
   const links = addElement(card,'div','project-links');
   const url = externalLink(project.url);
   if (url) {
@@ -155,6 +211,11 @@ function addProject(project) {
       preview.showModal();
     };
   }
+  const target = links.querySelector('button') || links.querySelector('a');
+  if (target) {
+    cover.classList.add('interactive');
+    cover.onclick = ()=>target.click();
+  }
 }
 if(catalogue.length) {
   cards.replaceChildren();
@@ -163,6 +224,7 @@ if(catalogue.length) {
   for (const [index,category] of ['All',...categories].entries()) {
     const button = addElement($('.filters'),'button','',category);
     button.setAttribute('aria-controls','cards');
+    if (index===0) button.textContent = 'All ('+catalogue.length+')';
     button.onclick = () => {
       for(const option of all('.filters button')) option.setAttribute('aria-pressed',String(option === button));
       const matching = [];

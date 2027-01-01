@@ -38,16 +38,12 @@ nav .btn {min-height:42px;font-size:14px;padding:0 18px;border-color:#40535c}
 .hero {position:relative;display:flex;align-items:center;min-height:clamp(585px,46.5vw,703px);padding-block:70px}
 .intro {position:relative;z-index:1;width:50%}
 .eyebrow,.status,.kicker {font:500 12px/1.45 var(--mono);color:var(--mint);text-transform:uppercase;letter-spacing:1.8px;gap:13px}
-.status:before {content:"";width:7px;height:7px;background:var(--mint);border-radius:50%;box-shadow:0 0 0 5px #58f1cd12,0 0 15px #58f1cd9c;margin-left:5px}
 h1,h2,h3,p {margin:0}
 h1,h2,h3 {line-height:1.06;letter-spacing:-.045em;font-weight:650}
 h1 {font-size:clamp(50px,6.35vw,89px);letter-spacing:-.058em;margin:21px 0 24px;line-height:1.03;font-weight:700}
-h1 span {display:block;color:var(--mint);background:linear-gradient(104deg,#6df4ce 7%,#61e6e4 54%,#67baff 92%);background-clip:text;-webkit-text-fill-color:transparent;width:max-content;padding-right:.08em}
 p {color:var(--muted)}
 .intro p {max-width:min(94%,470px);font-size:clamp(17px,1.35vw,19px);line-height:1.65;text-wrap:pretty;color:#afbdcc}
 .actions {gap:14px;margin-top:32px}
-.github .icon:first-child {fill:currentColor;stroke:none;width:20px;height:20px}
-.github .icon:last-child {width:16px;color:#b2becc;margin-left:-4px}
 .visual {position:absolute;right:-5.8%;width:57%;aspect-ratio:5/4;mix-blend-mode:screen;user-select:none}
 .visual img {display:block;width:100%;height:auto;pointer-events:none;mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent),linear-gradient(transparent,#000 7%,#000 92%,transparent),radial-gradient(ellipse closest-side,#000 85%,transparent 116%);mask-composite:intersect}
 .visual canvas {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
@@ -62,12 +58,12 @@ p {color:var(--muted)}
 .tools .docker {font-size:clamp(20px,1.68vw,24px);letter-spacing:-1px}
 .tools .docker svg,.tools .nvidia svg {width:1.9em}
 .tools .torch {font-weight:500}
-.section,footer {padding-block:78px;border-bottom:1px solid var(--line)}
+.section,footer {padding-block:70px;border-bottom:1px solid var(--line)}
 .eyebrow:before {content:"";width:30px;height:1px;background:currentColor}
-h2 {font-size:clamp(38px,4vw,56px);margin-top:14px}
+h2 {font-size:clamp(36px,3.35vw,48px);letter-spacing:-.05em}
 h3 {font-size:clamp(23px,2vw,28px);letter-spacing:-.035em;line-height:1.2}
 .grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:34px}
-article {border:1px solid var(--line);background:var(--panel);border-radius:17px;overflow:hidden}
+article {border:1px solid var(--line);background:var(--panel);border-radius:14px;overflow:hidden}
 .study {--tint:var(--mint);position:relative;isolation:isolate;padding:32px;display:flex;align-items:flex-start;flex-direction:column;background:radial-gradient(ellipse at top right,#103533,transparent 65%),var(--panel);transition:border-color .2s}
 .study:nth-child(2) {--tint:#79c7ff;background:radial-gradient(ellipse at top right,#112d4c,transparent 65%),var(--panel)}
 .study svg.decor {position:absolute;width:46%;right:-4%;top:-10%;z-index:-1;color:var(--tint);opacity:.38;mask-image:linear-gradient(210deg,#000 28%,transparent 80%)}
@@ -85,9 +81,7 @@ article {border:1px solid var(--line);background:var(--panel);border-radius:17px
 .filters {display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
 .filters button,.switch button {font-weight:500;font-size:14px;padding:7px 17px;border-radius:24px;border:1px solid #32414c;transition:.2s}
 button[aria-pressed="true"] {background:#13352f;color:var(--mint);border-color:#2c7867}
-.project {padding:26px}
-.art {height:clamp(145px,14vw,205px);margin:-26px -26px 23px;background:radial-gradient(ellipse at 50% 95%,var(--glow),transparent 80%),#090f19;display:grid;place-items:center;border-bottom:1px solid #ffffff0a}
-.art svg {width:100%;height:100%;max-height:clamp(145px,14vw,205px)}
+.project {padding:25px}
 .kicker {font-size:11px;letter-spacing:1.35px}
 .project h3 {margin:8px 0 10px}
 .split {display:grid;grid-template-columns:36% 1fr;gap:6%}
@@ -196,11 +190,149 @@ body:has(dialog[open]) {overflow:hidden}
 #preview h3 {font-size:22px;margin:0}
 @media(min-width:950px) {
   .project.wide {grid-column:1/-1;display:grid!important;grid-template-columns:calc(50% - 11px) 1fr;grid-template-rows:auto 1fr auto;column-gap:48px;padding:28px}
-  .project.wide .art {grid-row:1/5;height:auto;min-height:190px;margin:-28px 0 -28px -28px;border-bottom:0;border-right:1px solid var(--line)}
-  .project.wide p {grid-column:2}
+    .project.wide p {grid-column:2}
 }
 @media(max-width:420px) {
   .filters {gap:7px}
   .project {padding:21px}
-  .art {margin:-21px -21px 20px}
+  }
+
+/* Portfolio layout */
+:root {--bg:#080d12;--panel:#0d151d;--line:#233039;--mint:#73efd0;--header:76px}
+header {background:#080d12ef}
+.wrap {width:min(86%,1170px)}
+.brand img {border-radius:50%;object-fit:cover;border:1px solid #819e9c}
+.top-actions,.location,.stack {display:flex;align-items:center}
+.top-actions {gap:24px}
+.github {padding:6px 1px;color:#c8d2da}
+.github:hover {color:var(--mint)}
+.github .icon {fill:currentColor;stroke:none;width:22px;height:22px}
+.links {font-size:15px;gap:clamp(22px,2.7vw,40px)}
+.links a[aria-current]:after {background:transparent}
+.btn {border-radius:8px;min-height:49px;font-size:14.5px;padding-inline:21px}
+.btn .icon {width:17px;height:17px}
+nav .btn {border-color:#3b4952;padding-inline:17px;min-height:40px}
+#home {border-bottom:1px solid var(--line);background:radial-gradient(ellipse 37% 77% at 72% 46%,#0a303c80,transparent),radial-gradient(ellipse 23% 55% at 60% 50%,#09342b59,transparent)}
+#home:before {background-size:48px 48px;opacity:.63}
+.hero {min-height:clamp(550px,43vw,620px);padding-block:64px}
+.status {font-size:12px;letter-spacing:1.55px;font-weight:500}
+.status:before {content:"";width:28px;background:var(--mint);height:1px}
+h1 {color:#f4f7fa;font-size:clamp(46px,6.2vw,86px);line-height:1.015;font-weight:650;margin:20px 0 22px;letter-spacing:-.057em}
+h1 span {display:block;white-space:nowrap}
+.intro p {max-width:min(96%,486px);line-height:1.6;color:#acbac7;font-size:clamp(16px,1.33vw,18px)}
+.actions {margin-top:29px}
+.location {margin-top:25px;gap:8px;font-size:14px;color:#92a4b4}
+.location .icon {width:16px;height:16px;color:#96aebc}
+.visual {right:-2.9%;width:53%;isolation:isolate}
+.visual img {filter:saturate(.84) brightness(.95);mix-blend-mode:screen}
+.field {position:absolute;width:115%;height:115%;top:-8%;left:-7.5%;z-index:-1}
+#projects {padding-top:54px}
+#projects .row {gap:16px 40px}
+#projects .filters {gap:8px;margin-top:4px}
+.filters button {border:1px solid transparent;border-radius:7px;padding:7px 13px;color:#adbbca}
+.filters button[aria-pressed="true"] {color:var(--mint);background:#14302c;border-color:#245048}
+.filters button:hover {color:var(--mint);border-color:#27554d}
+.grid {gap:26px;margin-top:30px}
+.project {transition:border-color .2s;background:#0c131b}
+.project:hover {border-color:#405567}
+.art {aspect-ratio:5/2;position:relative;overflow:hidden;display:grid;place-items:center;margin:-25px -25px 22px;background:radial-gradient(ellipse at 50% 70%,var(--glow),var(--shade) 84%);border-bottom:1px solid #ffffff10}
+.art.interactive {cursor:pointer}
+.art svg {width:100%;height:100%;position:absolute;inset:0}
+.art svg,.art img {transition:transform .4s ease}
+.art:hover svg {transform:scale(1.035)}
+.art img {position:absolute;width:75%;top:13%;box-shadow:0 10px 42px #03060766;outline:1px solid #ffffff25;border-radius:8px}
+.art[data-art="phone"] img {top:9%;width:42%}
+.art:hover img {transform:translateY(-5px)}
+.project .kicker {font-size:11px}
+.project p {line-height:1.6;font-size:15.5px}
+.stack {flex-wrap:wrap;gap:6px 17px;margin-top:17px;color:#9cb0bb;font:12px/1.6 var(--mono)}
+.stack span {position:relative}
+.stack span+span:before {position:absolute;content:"";width:3px;height:3px;left:-10px;top:8px;background:#526d75;border-radius:50%}
+.project-links {border-top:1px solid #202d37;padding-top:16px;gap:23px}
+.project-links:empty {display:none}
+.project-links .arrow {font-weight:500}
+.project-links .arrow:hover {color:var(--mint)}
+.project-links button {color:#c0cdd7}
+#lab h2 {margin-top:13px}
+.about {display:grid;grid-template-columns:27% 1fr;gap:8%;align-items:center;border:0}
+.portrait img {width:100%;height:auto;display:block;border-radius:14px}
+.bio {max-width:61ch;font-size:17px}
+.bio h2 {margin-bottom:22px}
+.bio p+p {margin-top:16px}
+#resume .download {width:max-content;margin-top:24px}
+.entry em {font:13px var(--mono)}
+footer h2 {margin-top:18px}
+footer h2 a:hover {color:var(--mint)}
+@media (min-width:950px) {
+  .project.wide .art {grid-row:1/6;height:auto;aspect-ratio:auto;min-height:228px;margin:-28px 0 -28px -28px;border:0;border-right:1px solid var(--line)}
+  .project.wide .art svg {width:100%;height:100%}
+  .project.wide .art[data-art="weave"] svg {transform:scale(.78)}
+}
+@media(max-width:1050px) {
+  .wrap {width:89%}
+  .hero {min-height:510px;padding-block:54px}
+  .actions {gap:10px}
+  .actions .btn {padding-inline:16px}
+  .links {gap:20px}
+  .top-actions {gap:16px}
+  .grid {gap:20px}
+  #projects .filters {gap:4px}
+  #projects .filters button {padding-inline:10px}
+  .location {font-size:13px}
+  .about {grid-template-columns:30% 1fr;gap:6%}
+  .bio {font-size:16px}
+}
+@media(max-width:800px) {
+  :root {--header:66px}
+  .top-actions {gap:14px}
+  .top-actions .btn {margin:0}
+  .brand img {width:32px;height:32px}
+  #projects .row {align-items:flex-start}
+  .actions .btn {padding-inline:12px;gap:8px;min-height:46px;font-size:14px}
+  .status {letter-spacing:1.25px;font-size:11px}
+  .hero {min-height:450px}
+  .wrap {width:90%}
+  .about {align-items:start}
+}
+@media(max-width:700px) {
+  #home {background:radial-gradient(ellipse 80% 40% at 50% 75%,#0b2d456b,transparent)}
+  .hero {padding:49px 0 15px}
+  h1 {font-size:min(12.9vw,74px);margin:19px 0}
+  .intro p {max-width:480px}
+  .actions {margin-top:23px}
+  .location {margin-top:18px}
+  .visual {width:min(97%,410px);right:auto;margin-top:20px}
+  #projects {padding-top:38px}
+  #projects .filters {gap:5px}
+  .grid {margin-top:22px}
+  .about {display:block}
+  .portrait {float:right;width:min(24vw,111px);margin:0 0 14px 20px}
+  .top-actions {gap:15px}
+  .github .icon {width:20px}
+  nav .btn {font-size:13px;min-height:36px;padding-inline:12px;gap:7px}
+  .brand {font-size:21px}
+  .links {gap:0}
+  #projects .filters button {font-size:13px;padding:6px 10px}
+  .bio h2 {margin-bottom:16px}
+}
+@media(max-width:420px) {
+  .art {margin:-21px -21px 21px}
+  .actions .btn {padding-inline:14px;font-size:13.5px}
+  .top-actions {gap:12px}
+  .status {font-size:10.5px;letter-spacing:1.1px;gap:10px}
+  .status:before {width:19px}
+}
+@media(max-width:370px) {
+  .actions .btn {font-size:13px;padding-inline:9px;gap:5px}
+  .top-actions .github {display:none}
+  .status {font-size:10px;letter-spacing:.7px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .art img,.art svg {transition:none}
+  .art:hover img,.art:hover svg {transform:none}
+}
+@media(max-width:510px) {
+  #projects .filters {display:grid;width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  #projects .filters button {min-height:40px;padding:5px 4px}
+  #projects .filters button[aria-pressed="false"] {border-color:var(--line)}
 }

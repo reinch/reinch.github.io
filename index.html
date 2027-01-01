@@ -5,9 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#070c12">
 <meta name="description" content="Muhammad Zubair Raihan's portfolio. Local AI, document retrieval, LLM inference research, and software projects in East Java, Indonesia.">
-<title>Muhammad Zubair Raihan — AI &amp; Software</title>
+<title>Muhammad Zubair Raihan — AI Systems &amp; Software Development</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2036%22%20fill%3D%22none%22%20stroke%3D%22%2358f1cd%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%20aria-hidden%3D%22true%22%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22m18%202%2015%208.5v15L18%2034%203%2025.5v-15Z%20M3%2010.5l15%208.4%2015-8.4m-15%208.4V34M10.5%2030V15L25.5%206m0%2024V15L10.5%206%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%2218%22%20cy%3D%2218.7%22%20r%3D%222.5%22%20fill%3D%22%2358f1cd%22%2F%3E%0A%20%20%20%20%20%20%3C%2Fsvg%3E">
-<link rel="stylesheet" href="portfolio.css">
+<link rel="canonical" href="https://reinch.github.io/">
+<meta property="og:title" content="Muhammad Zubair Raihan — AI Systems &amp; Software">
+<meta property="og:description" content="Local language models, document AI and software projects from Nganjuk, Indonesia.">
+<meta property="og:image" content="https://reinch.github.io/neural-brain.webp">
+<link rel="stylesheet" href="portfolio.css?v=2">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -22,39 +26,77 @@
 <header>
   <nav class="wrap" aria-label="Primary">
     <a href="#home" class="brand" aria-label="Reinch home">
-      <svg class="logo" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" aria-hidden="true">
-        <path d="m18 2 15 8.5v15L18 34 3 25.5v-15Z M3 10.5l15 8.4 15-8.4m-15 8.4V34M10.5 30V15L25.5 6m0 24V15L10.5 6"/>
-        <circle cx="18" cy="18.7" r="2.5" fill="currentColor"/>
-      </svg>
-      <span>reinch<em>.</em></span>
+      <img src="assets/img/my-profile-img.jpg" alt="" width="38" height="38"><span>reinch<em>.</em></span>
     </a>
     <div class="links" id="links">
       <a href="#home" aria-current="location">Home</a>
-      <a href="#lab">AI Lab</a>
       <a href="#projects">Projects</a>
+      <a href="#lab">Research</a>
       <a href="#about">About</a>
-      <a href="#resume">Resume</a>
+      <a href="#resume">Résumé</a>
     </div>
-    <a class="btn" href="#contact">Let's talk <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
-    <button id="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false"><svg class="icon"><use href="#bars"/></svg></button>
+    <div class="top-actions">
+      <a class="github" href="https://github.com/reinch" aria-label="Raihan on GitHub"><svg class="icon" aria-hidden="true"><use href="#gh"/></svg></a>
+      <a class="btn" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+      <button id="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false"><svg class="icon"><use href="#bars"/></svg></button>
+    </div>
   </nav>
 </header>
 <main>
   <section id="home" aria-labelledby="name">
     <div class="wrap hero">
       <div class="intro">
-        <div class="status">AI &amp; Machine Learning</div>
-        <h1 id="name">Muhammad <span>Zubair Raihan.</span></h1>
-        <p>I build local AI tools for technical documents and study how language models perform on a single GPU.</p>
+        <div class="status">AI systems &amp; software development</div>
+        <h1 id="name">Muhammad <span>Zubair Raihan<em>.</em></span></h1>
+        <p>I build tools that turn technical documents into searchable text and study how to run language models on a single GPU.</p>
         <div class="actions">
-          <a class="btn primary" href="#lab">Explore AI Lab <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
-          <a class="btn github" href="https://github.com/reinch"><svg class="icon" aria-hidden="true"><use href="#gh"/></svg>GitHub<svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+          <a class="btn primary" href="#projects">View projects <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+          <a class="btn download" href="Muhammad-Zubair-Raihan-CV.pdf" download>Download CV <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
         </div>
+        <div class="location"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Nganjuk, East Java, Indonesia</div>
       </div>
       <div class="visual" aria-hidden="true">
-        <img alt="" fetchpriority="high" draggable="false" src="neural-brain.webp">
+        <svg class="field" viewBox="0 0 700 560"></svg>
+        <img alt="" fetchpriority="high" draggable="false" src="neural-brain.webp" width="1400" height="1120">
         <canvas></canvas>
       </div>
+    </div>
+  </section>
+  <section id="projects" class="section wrap" aria-labelledby="work-title">
+    <div class="row" id="portfolio">
+      <h2 id="work-title">Projects<em>.</em></h2>
+      <div class="filters" role="group" aria-label="Filter projects"></div>
+    </div>
+    <div class="grid" id="cards"><a href="https://github.com/reinch">Browse projects on GitHub ↗</a></div>
+  </section>
+  <section id="lab" class="section wrap">
+    <div class="eyebrow">Undergraduate research · In progress</div>
+    <h2>Applied AI<em>.</em></h2>
+    <div class="grid">
+      <article class="study">
+        <svg class="decor" viewBox="0 0 240 200" aria-hidden="true"></svg>
+        <span class="tile"><svg class="icon" aria-hidden="true"><use href="#chip"/></svg></span>
+        <h3>vLLM vs. SGLang</h3>
+        <p>I compare response times and throughput for the same vehicle engineering questions on one NVIDIA A40.</p>
+        <div class="tags"><span>LLM inference</span><span>Qwen</span><span>48 GB VRAM</span></div>
+        <button class="arrow" data-study="inference" aria-haspopup="dialog">View study design <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+      </article>
+      <article class="study">
+        <svg class="decor" viewBox="0 0 240 200" aria-hidden="true"></svg>
+        <span class="tile"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg></span>
+        <h3>Vehicle document Q&amp;A</h3>
+        <p>I trace answers back to manuals and regulations to find out whether an error began during extraction, retrieval or generation.</p>
+        <div class="tags"><span>RAG</span><span>Qdrant</span><span>FastAPI</span></div>
+        <button class="arrow" data-study="retrieval" aria-haspopup="dialog">Explore the pipeline <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+      </article>
+    </div>
+  </section>
+  <section id="about" class="section wrap about">
+    <div class="portrait"><img loading="lazy" src="assets/img/my-profile-img.jpg" alt="Muhammad Zubair Raihan" width="1004" height="1004"></div>
+    <div class="bio">
+      <h2>About me<em>.</em></h2>
+      <p>I'm Raihan, an Information Systems student at Universitas Nusantara PGRI Kediri. I started in multimedia, working with graphics and video, before moving into web development and machine learning.</p>
+      <p>In the lab, I work on local AI systems for vehicle engineering. When a model gives a wrong answer, I follow the question back through the system. Did the PDF parser miss a table? Did the search return the wrong passage? Or did the model misread it?</p>
     </div>
   </section>
   <div class="toolband" id="skills">
@@ -69,45 +111,8 @@
       <span><svg viewBox="0 0 32 32" aria-hidden="true"><path fill-rule="evenodd" d="m16 1 13 7.5v15L23 27l-5-5 4-2.3v-7.4L16 9l-6 3.3v7.4L16 23l3-1.6 5 5L16 31 3 23.5v-15ZM13 14l3-1.7 3 1.7v4l-3 1.7-3-1.7Z"/></svg>Qdrant</span>
     </div>
   </div>
-  <section id="lab" class="section wrap">
-    <div class="eyebrow">01 / Research</div>
-    <h2>AI Lab<em>.</em></h2>
-    <div class="grid">
-      <article class="study">
-        <svg class="decor" viewBox="0 0 240 200" aria-hidden="true"></svg>
-        <span class="tile"><svg class="icon" aria-hidden="true"><use href="#chip"/></svg></span>
-        <h3>vLLM vs. SGLang</h3>
-        <p>How quickly can each framework answer questions about vehicle engineering on a single NVIDIA A40?</p>
-        <div class="tags"><span>LLM inference</span><span>Qwen</span><span>48 GB VRAM</span></div>
-        <button class="arrow" data-study="inference" aria-haspopup="dialog">View study design <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
-      </article>
-      <article class="study">
-        <svg class="decor" viewBox="0 0 240 200" aria-hidden="true"></svg>
-        <span class="tile"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg></span>
-        <h3>Vehicle document Q&amp;A</h3>
-        <p>How can a local AI assistant find the right passage in a technical manual or regulation and back up its answer?</p>
-        <div class="tags"><span>RAG</span><span>Qdrant</span><span>FastAPI</span></div>
-        <button class="arrow" data-study="retrieval" aria-haspopup="dialog">Explore the pipeline <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
-      </article>
-    </div>
-  </section>
-  <section id="projects" class="section wrap">
-    <div id="portfolio" class="eyebrow">02 / Projects</div>
-    <div class="row">
-      <h2>Selected work<em>.</em></h2>
-      <div class="filters" role="group" aria-label="Filter projects"></div>
-    </div>
-    <div class="grid" id="cards"><a href="https://github.com/reinch">Browse projects on GitHub ↗</a></div>
-  </section>
-  <section id="about" class="section wrap split">
-    <div><div class="eyebrow">03 / About</div><h2>About me<em>.</em></h2></div>
-    <div class="bio">
-      <p>I'm Raihan, an Information Systems student at Universitas Nusantara PGRI Kediri. I live in Nganjuk, East Java, Indonesia.</p>
-      <p>I started in multimedia, working with graphics and video. Today I spend much of my time in the lab, testing language models and tracing where a document search goes wrong.</p>
-    </div>
-  </section>
   <section id="resume" class="section wrap split">
-    <div><div class="eyebrow">04 / Resume</div><h2>Experience &amp; education<em>.</em></h2></div>
+    <div><h2>Experience &amp; education<em>.</em></h2><a class="btn download" href="Muhammad-Zubair-Raihan-CV.pdf" download>Download CV <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
     <div>
       <div class="entry"><em>Aug 2023 – Jan 2024</em><h3>Teaching Assistant</h3><p>Universitas Nusantara PGRI Kediri</p><p>I prepared class materials, guided discussions and reviewed student assignments.</p></div>
       <div class="entry"><em>2023 – 2027 · Expected</em><h3>Bachelor's in Information Systems</h3><p>Universitas Nusantara PGRI Kediri</p></div>
@@ -117,7 +122,7 @@
 </main>
 <footer id="contact">
   <div class="wrap">
-    <div class="eyebrow">05 / Contact</div>
+    <div class="eyebrow">Get in touch</div>
     <h2><a href="mailto:sartareza51@gmail.com">sartareza51@gmail.com <em>↗</em></a></h2>
     <div class="row">
       <div class="social"><a href="https://www.instagram.com/mz.raihans/">Instagram ↗</a><a href="https://github.com/reinch">GitHub ↗</a></div>
@@ -128,7 +133,7 @@
 <dialog aria-labelledby="research-title">
   <div class="dialog-body">
     <div class="row" style="flex-direction:row;align-items:center">
-      <div class="eyebrow">AI Lab / In progress</div>
+      <div class="eyebrow">Research · In progress</div>
       <button class="close" aria-label="Close research details"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
     </div>
     <h3 id="research-title"></h3>
@@ -144,6 +149,6 @@
   </div>
 </dialog>
 <script src="projects.js"></script>
-<script src="portfolio.js"></script>
+<script src="portfolio.js?v=2"></script>
 </body>
 </html>
