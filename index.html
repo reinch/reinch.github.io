@@ -1,487 +1,149 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>CV - Muhamamd Zubair Raihan</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070c12">
+<meta name="description" content="Muhammad Zubair Raihan's portfolio. Local AI, document retrieval, LLM inference research, and software projects in East Java, Indonesia.">
+<title>Muhammad Zubair Raihan — AI &amp; Software</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2036%22%20fill%3D%22none%22%20stroke%3D%22%2358f1cd%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22%20aria-hidden%3D%22true%22%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22m18%202%2015%208.5v15L18%2034%203%2025.5v-15Z%20M3%2010.5l15%208.4%2015-8.4m-15%208.4V34M10.5%2030V15L25.5%206m0%2024V15L10.5%206%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%2218%22%20cy%3D%2218.7%22%20r%3D%222.5%22%20fill%3D%22%2358f1cd%22%2F%3E%0A%20%20%20%20%20%20%3C%2Fsvg%3E">
+<link rel="stylesheet" href="portfolio.css">
 </head>
-
-<body class="index-page">
-
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <div class="profile-img">
-      <img src="assets/img/my-profile-img.jpg" alt="" class="img-fluid rounded-circle">
-    </div>
-
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <!-- Uncomment the line below if you also wish to use an image logo -->
-      <!-- <img src="assets/img/logo.png" alt=""> -->
-      <h1 class="sitename">Raihan's CV</h1>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow-up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="arrow-right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="bars" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+  <symbol id="docs" viewBox="0 0 24 24"><path d="M12 22H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8l6 6v3m-7-9v6h7M7 12h5m-5 4h3"/><circle cx="17" cy="16.5" r="3.8"/><path d="m20 19 2.5 3"/></symbol>
+  <symbol id="gh" viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.79 23.38c.6.11.82-.26.82-.58l-.01-2.24c-3.34.72-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.77.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.95 0-1.32.47-2.39 1.23-3.23-.12-.3-.53-1.53.12-3.19 0 0 1.01-.32 3.3 1.23a11.4 11.4 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.89.12 3.19a4.67 4.67 0 0 1 1.23 3.23c0 4.62-2.81 5.64-5.49 5.94.43.38.82 1.11.82 2.24l-.01 3.32c0 .32.21.69.83.58A12 12 0 0 0 12 .5Z"/></symbol>
+</svg>
+<header>
+  <nav class="wrap" aria-label="Primary">
+    <a href="#home" class="brand" aria-label="Reinch home">
+      <svg class="logo" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" aria-hidden="true">
+        <path d="m18 2 15 8.5v15L18 34 3 25.5v-15Z M3 10.5l15 8.4 15-8.4m-15 8.4V34M10.5 30V15L25.5 6m0 24V15L10.5 6"/>
+        <circle cx="18" cy="18.7" r="2.5" fill="currentColor"/>
+      </svg>
+      <span>reinch<em>.</em></span>
     </a>
-
-    <div class="social-links text-center">
-      <a href="https://www.instagram.com/mz.raihans/" class="instagram"><i class="bi bi-instagram"></i></a>
-      <a href="https://github.com/reinch" class="github"><i class="bi bi-github"></i></a>
-      <!-- <a href="https://www.facebook.com/Reyhandelsantrye" class="facebook"><i class="bi bi-facebook"></i></a> -->
-      <a href="www.linkedin.com/in/mzraihan" class="linkedin"><i class="bi bi-linkedin"></i></a>
+    <div class="links" id="links">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#lab">AI Lab</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#resume">Resume</a>
     </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#home" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#portfolio"><i class="bi bi-archive navicon"></i> Project</a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-      </ul>
-    </nav>
-
-  </header>
-
-  <main class="main">
-
-    <!-- Hero Section -->
-    <section id="home" class="home section dark-background">
-
-      <img src="assets/img/home-bg.jpg" alt="" data-aos="fade-in" class="">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h2>Muhammad Zubair Raihan</h2>
-        <p>Passionate in <span class="typed" data-typed-items="Software Engineering, Bussiness, Machine Learning, Robotic Automation">Designer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
-      </div>
-
-    </section><!-- /Hero Section -->
-
-    <!-- About Section -->
-    <section id="about" class="about section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>About</h2>
-        <p>Fifth-semester Information Systems student at Universitas Nusantara PGRI Kediri with a strong interest in Software, Machine Learning and Artificial intelligence. Experienced as a Teaching Assistant, supporting peers in the same semester through effective communication, a solid academic portfolio, and recognized soft skills. Demonstrates adaptive learning, collaborative problem-solving, and the ability to convey complex concepts clearly. Motivated to apply academic knowledge to practical projects and contribute to innovative technology solutions.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4">
-            <img src="assets/img/my-profile-img.jpg" class="img-fluid" alt="">
-          </div>
-          <div class="col-lg-8 content">
-            <h2>University Student &amp; Tech Enthusiast.</h2> <br>
-            <!--             <p class="fst-italic py-3">
-              A short profile about me :
-            </p> -->
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>20 November 2005</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>reinch.github.io</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+62 838 9491 8883</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Address:</strong> <span>Nganjuk, Jawa Timur, Indonesia</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>20</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Pursuing Bachelor</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>reyforprofesional@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Experience:</strong> <span>Fresh Graduate</span></li>
-                </ul>
-              </div>
-            </div>
-            <p class="py-3">
-              <b>Skills.</b><br>
-              Expert : English <br>
-              Intermediate : Graphic Design, UI/UX<br>
-              Basic : C, C++, Python, HTML, CSS, JavaScript, PHP, SQL.
-            </p>
-          </div>
+    <a class="btn" href="#contact">Let's talk <svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+    <button id="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false"><svg class="icon"><use href="#bars"/></svg></button>
+  </nav>
+</header>
+<main>
+  <section id="home" aria-labelledby="name">
+    <div class="wrap hero">
+      <div class="intro">
+        <div class="status">AI &amp; Machine Learning</div>
+        <h1 id="name">Muhammad <span>Zubair Raihan.</span></h1>
+        <p>I build local AI tools for technical documents and study how language models perform on a single GPU.</p>
+        <div class="actions">
+          <a class="btn primary" href="#lab">Explore AI Lab <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+          <a class="btn github" href="https://github.com/reinch"><svg class="icon" aria-hidden="true"><use href="#gh"/></svg>GitHub<svg class="icon" aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
         </div>
-
       </div>
-
-    </section><!-- /About Section -->
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills section light-background">
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Resume</h2>
-        <p>Education and Some Personal Information.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="row">
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Summary</h3>
-
-            <div class="resume-item pb-0">
-              <h4>Muhammad Zubair Raihan</h4>
-              <p><em>Passionate Learning Tech Stuff and Bussiness.</em></p>
-              <ul>
-                <li>Nganjuk, East Java, Indonesia</li>
-                <li>+62 838 9491 8883</li>
-                <li>reyforprofesional@gmail.com</li>
-              </ul>
-            </div><!-- Edn Resume Item -->
-
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Multimedia</h4>
-              <h5>2020 - 2023</h5>
-              <p><em>SMKN 1 Tanjunganom, Nganjuk, East Java</em></p>
-              <p>Relevant subjects: Graphic Design, Photography and Videography, Audio and Video Processing.</p>
-            </div><!-- Edn Resume Item -->
-
-            <div class="resume-item">
-              <h4>Bachelor of System Information</h4>
-              <h5>2023 - 2027</h5>
-              <p><em>Universitas Nusantara PGRI Kediri</em></p>
-              <p>Relevant subjects: HTML, CSS, SQL, Python.</p>
-            </div><!-- Edn Resume Item -->
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Professional Experience</h3>
-            <div class="resume-item">
-              <h4>Teaching Assistant</h4>
-              <h5>1 August 2023 - 1 January 2024</h5>
-              <p><em>Universitas Nusantara PGRI Kediri</em></p>
-              <ul>
-                  <li>Assist lecturers in preparing lecture materials and providing teaching to students.</li> 
-                  <li>Guide and support students in understanding the subject matter and their assignments.</li> 
-                  <li>Manage class discussions and question and answer sessions to ensure students' understanding of the material.</li> 
-                  <li>Compiling and correcting assignments and exams.</li>
-                  <li>Provide constructive feedback to students to assist their academic improvement. </li>
-              </ul>
-            </div><!-- Edn Resume Item -->
-
-            </div><!-- Edn Resume Item -->
-
-          </div>
-
-        </div>
-
+      <div class="visual" aria-hidden="true">
+        <img alt="" fetchpriority="high" draggable="false" src="neural-brain.webp">
+        <canvas></canvas>
       </div>
-
-    </section><!-- /Resume Section -->
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio section light-background">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Personal Project</h2>
-        <p>Some of Projects I've Created.</p>
-      </div>
-      <!-- End Section Title -->
-
-      <div class="container">
-
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-            <li data-filter="*" class="filter-active">All </li>
-            <li data-filter=".filter-app">Software</li>
-            <li data-filter=".filter-product">Machine Learning</li>
-            <li data-filter=".filter-branding">Bussiness</li>
-            <li data-filter=".filter-books">Website</li>
-          </ul><!-- End Portfolio Filters -->
-
-          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/app-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Desain 1</h4>
-                  <p>UI/UX Designer AI Safety Road Software</p>
-                  <a href="assets/img/portfolio/app-1.jpg" title="UI/UX Project" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/app-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Software Testing</h4>
-                  <p>Testing a Software Using Selenium IDE, Apache Jmeter, and PHP Unit.</p>
-                  <a href="assets/img/portfolio/app-2.jpg" title="Software Testing" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/app-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Desain 2</h4>
-                  <p>UI/UX Designer Dotify App</p>
-                  <a href="assets/img/portfolio/app-3.jpg" title="UI/UX Project" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/product-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Machine Learning</h4>
-                  <p>Otomisasi Agen Properti</p>
-                  <a href="assets/img/portfolio/product-1.jpg" title="Machine Learning 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/product-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Product 2</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/product-2.jpg" title="Product 2" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-                        <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/product-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Product 3</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/product-3.jpg" title="Product 3" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/branding-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Analisa Bisnis</h4>
-                  <p>Analisa Bisnis Tenun Ikat Kediri</p>
-                  <a href="assets/img/portfolio/branding-1.jpg" title="Bussiness 1" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/branding-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Branding 2</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/branding-2.jpg" title="Branding 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/branding-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Branding 3</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/branding-3.jpg" title="Branding 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/books-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Nasa Rest Client</h4>
-                  <p>Website Rest Client Dengan Memanfaatkan API Public Nasa.</p>
-                  <a href="assets/img/portfolio/books-1.jpg" title="Rest Client 1" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/books-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Servisin Aja Rest Client Website</h4>
-                  <p>Website Pencarian Segala Jenis Perbaikan Dengan Menggunakan Public API ifixit.</p>
-                  <a href="assets/img/portfolio/books-2.jpg" title="Rest Client 2" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/books-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Books 3</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/books-3.jpg" title="Branding 3" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-          </div><!-- End Portfolio Container -->
-
-        </div>
-
-      </div>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>Contact and Address for Bussiness Purpose.</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-5">
-
-            <div class="info-wrap">
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-                <i class="bi bi-geo-alt flex-shrink-0"></i>
-                <div>
-                  <h3>Address</h3>
-                  <p>Banjaranyar, Nganjuk, East Java</p>
-                </div>
-              </div><!-- End Info Item -->
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-                <i class="bi bi-envelope flex-shrink-0"></i>
-                <div>
-                  <h3>Email</h3>
-                  <p>sartareza51@gmail.com</p>
-                </div>
-              </div><!-- End Info Item -->
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-                <i class="bi bi-telephone flex-shrink-0"></i>
-                <div>
-                  <h3>Phone Number</h3>
-                  <p>+62 838 9491 8883</p>
-                </div>
-              </div><!-- End Info Item -->
-
-              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d988.6064038178114!2d111.9913682015948!3d-7.637294109915588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sid!2sid!4v1747276596445!5m2!1sid!2sid" frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
-          </div>
-
-          <div class="col-lg-7">
-            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-              <div class="row gy-4">
-
-                <div class="col-md-6">
-                  <label for="name-field" class="pb-2">Your Name</label>
-                  <input type="text" name="name" id="name-field" class="form-control" required="">
-                </div>
-
-                <div class="col-md-6">
-                  <label for="email-field" class="pb-2">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email-field" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <label for="subject-field" class="pb-2">Subject</label>
-                  <input type="text" class="form-control" name="subject" id="subject-field" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <label for="message-field" class="pb-2">Message</label>
-                  <textarea class="form-control" name="message" rows="10" id="message-field" required=""></textarea>
-                </div>
-
-                <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                  <button type="submit">Send Message</button>
-                </div>
-
-              </div>
-            </form>
-          </div><!-- End Contact Form -->
-
-        </div>
-
-      </div>
-
-    </section><!-- /Contact Section -->
-
-  </main>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+    </div>
+  </section>
+  <div class="toolband" id="skills">
+    <div class="wrap tools" role="group" aria-label="Technologies I use">
+      <span><svg viewBox="0 0 32 32" aria-hidden="true">
+        <path id="py" fill-rule="evenodd" d="M8.6 8.4V5C8.6 1.7 11.5.8 16 .8S23.4 2 23.4 5v6.6c0 2.5-1.7 3.8-4 3.8h-7c-3.2 0-5.1 2.1-5.1 5v2.9H5c-3.1 0-4.6-2.6-4.6-7.1s1.7-6.5 4.6-6.5h11V8.4Zm4.6-4a1.5 1.5 0 1 0-3 0 1.5 1.5 0 1 0 3 0"/>
+        <use href="#py" transform="rotate(180 16 16)" opacity=".72"/></svg>Python</span>
+      <span class="torch"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0 6.1 9.9a14 14 0 1 0 19.8 0l-2.6 2.6a10.34 10.34 0 1 1-14.6 0L16 5.2Z"/><circle cx="21.6" cy="7.3" r="2.4"/></svg>PyTorch</span>
+      <span><svg viewBox="0 0 32 32" aria-hidden="true"><path fill-rule="evenodd" d="M16 1a15 15 0 1 0 .01 0ZM18.2 4 7.6 18h7.1L13 28l11.5-15h-7.4Z"/></svg>FastAPI</span>
+      <span class="docker"><svg viewBox="0 0 42 30" aria-hidden="true"><path d="M1 15h29c2 0 3-.5 4-1-2-1-2-5-1-7 3 1 5 3 5 5 2-1 3-.5 4 0-1.3 3-4 4-7 4-4 9-9 13-20 13S1 24 1 15Z"/><path id="box" d="M3 10h4.7v4H3Z"/><use href="#box" x="5.6"/><use href="#box" x="11.2"/><use href="#box" x="16.8"/><use href="#box" x="22.4"/><use href="#box" x="5.6" y="-5"/><use href="#box" x="11.2" y="-5"/><use href="#box" x="16.8" y="-5"/><use href="#box" x="16.8" y="-10"/></svg>docker</span>
+      <span class="nvidia"><svg viewBox="0 0 42 30" aria-hidden="true"><path fill-rule="evenodd" d="M15 0h27v30H15V0Zm0 5v3c8-1 14 2 18 7-6 7-12 9-18 8v3c9 1 17-3 24-10C31 7 24 4 15 5Zm0 5v4c3-1 6 1 8 5l5-4c-4-4-8-6-13-5Zm0 6v5c3 1 5 0 7-1l-4-5Z M15 5C8 6 3 10 0 14c4 7 9 10 15 12v-3C10 22 6 18 4 14c2-3 6-5 11-6Zm0 5c-3 0-6 2-8 4 2 4 5 6 8 7v-5l-2-2 2-.5Z"/></svg>NVIDIA</span>
+      <span><svg viewBox="0 0 32 32" aria-hidden="true"><path fill-rule="evenodd" d="m16 1 13 7.5v15L23 27l-5-5 4-2.3v-7.4L16 9l-6 3.3v7.4L16 23l3-1.6 5 5L16 31 3 23.5v-15ZM13 14l3-1.7 3 1.7v4l-3 1.7-3-1.7Z"/></svg>Qdrant</span>
+    </div>
+  </div>
+  <section id="lab" class="section wrap">
+    <div class="eyebrow">01 / Research</div>
+    <h2>AI Lab<em>.</em></h2>
+    <div class="grid">
+      <article class="study">
+        <svg class="decor" viewBox="0 0 240 200" aria-hidden="true"></svg>
+        <span class="tile"><svg class="icon" aria-hidden="true"><use href="#chip"/></svg></span>
+        <h3>vLLM vs. SGLang</h3>
+        <p>How quickly can each framework answer questions about vehicle engineering on a single NVIDIA A40?</p>
+        <div class="tags"><span>LLM inference</span><span>Qwen</span><span>48 GB VRAM</span></div>
+        <button class="arrow" data-study="inference" aria-haspopup="dialog">View study design <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+      </article>
+      <article class="study">
+        <svg class="decor" viewBox="0 0 240 200" aria-hidden="true"></svg>
+        <span class="tile"><svg class="icon" aria-hidden="true"><use href="#docs"/></svg></span>
+        <h3>Vehicle document Q&amp;A</h3>
+        <p>How can a local AI assistant find the right passage in a technical manual or regulation and back up its answer?</p>
+        <div class="tags"><span>RAG</span><span>Qdrant</span><span>FastAPI</span></div>
+        <button class="arrow" data-study="retrieval" aria-haspopup="dialog">Explore the pipeline <svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></button>
+      </article>
+    </div>
+  </section>
+  <section id="projects" class="section wrap">
+    <div id="portfolio" class="eyebrow">02 / Projects</div>
+    <div class="row">
+      <h2>Selected work<em>.</em></h2>
+      <div class="filters" role="group" aria-label="Filter projects"></div>
+    </div>
+    <div class="grid" id="cards"><a href="https://github.com/reinch">Browse projects on GitHub ↗</a></div>
+  </section>
+  <section id="about" class="section wrap split">
+    <div><div class="eyebrow">03 / About</div><h2>About me<em>.</em></h2></div>
+    <div class="bio">
+      <p>I'm Raihan, an Information Systems student at Universitas Nusantara PGRI Kediri. I live in Nganjuk, East Java, Indonesia.</p>
+      <p>I started in multimedia, working with graphics and video. Today I spend much of my time in the lab, testing language models and tracing where a document search goes wrong.</p>
+    </div>
+  </section>
+  <section id="resume" class="section wrap split">
+    <div><div class="eyebrow">04 / Resume</div><h2>Experience &amp; education<em>.</em></h2></div>
+    <div>
+      <div class="entry"><em>Aug 2023 – Jan 2024</em><h3>Teaching Assistant</h3><p>Universitas Nusantara PGRI Kediri</p><p>I prepared class materials, guided discussions and reviewed student assignments.</p></div>
+      <div class="entry"><em>2023 – 2027 · Expected</em><h3>Bachelor's in Information Systems</h3><p>Universitas Nusantara PGRI Kediri</p></div>
+      <div class="entry"><em>2020 – 2023</em><h3>Multimedia</h3><p>SMKN 1 Tanjunganom</p></div>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <div class="eyebrow">05 / Contact</div>
+    <h2><a href="mailto:sartareza51@gmail.com">sartareza51@gmail.com <em>↗</em></a></h2>
+    <div class="row">
+      <div class="social"><a href="https://www.instagram.com/mz.raihans/">Instagram ↗</a><a href="https://github.com/reinch">GitHub ↗</a></div>
+      <a class="arrow" href="#home">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+<dialog aria-labelledby="research-title">
+  <div class="dialog-body">
+    <div class="row" style="flex-direction:row;align-items:center">
+      <div class="eyebrow">AI Lab / In progress</div>
+      <button class="close" aria-label="Close research details"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <h3 id="research-title"></h3>
+    <p id="summary"></p>
+    <div class="switch" role="group" aria-label="Study details"></div>
+    <div class="detail" aria-live="polite"><strong></strong><p></p></div>
+  </div>
+</dialog>
+<dialog id="preview" aria-labelledby="preview-title">
+  <div class="dialog-body">
+    <div class="preview-bar"><h3 id="preview-title"></h3><button aria-label="Close project preview" class="close"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button></div>
+    <img alt="">
+  </div>
+</dialog>
+<script src="projects.js"></script>
+<script src="portfolio.js"></script>
 </body>
-
 </html>
